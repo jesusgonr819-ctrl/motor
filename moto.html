@@ -1,0 +1,248 @@
+export default function MotoBoutiqueLanding() {
+  const gallery = [
+    'https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1400&auto=format&fit=crop',
+    'https://images.unsplash.com/photo-1558980394-34764dbdbb83?q=80&w=1400&auto=format&fit=crop',
+    'https://images.unsplash.com/photo-1529429617124-aee711a5ac1c?q=80&w=1400&auto=format&fit=crop',
+    'https://images.unsplash.com/photo-1519751138087-5bf79df62d5b?q=80&w=1400&auto=format&fit=crop',
+  ]
+
+  return (
+    <div className="min-h-screen bg-black text-white overflow-hidden font-sans">
+      {/* NAVBAR */}
+      <header className="fixed top-0 left-0 w-full z-50 backdrop-blur-xl bg-black/40 border-b border-white/10">
+        <div className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+          <div>
+            <h1 className="text-2xl font-black tracking-[0.25em]">
+              MOTO <span className="text-red-500">BOUTIQUE</span>
+            </h1>
+          </div>
+
+          <nav className="hidden md:flex items-center gap-10 text-sm text-gray-300">
+            <a href="#" className="hover:text-white transition">Inicio</a>
+            <a href="#" className="hover:text-white transition">Servicios</a>
+            <a href="#" className="hover:text-white transition">Catálogo</a>
+            <a href="#" className="hover:text-white transition">Galería</a>
+            <a href="#" className="hover:text-white transition">Contacto</a>
+          </nav>
+
+          <button className="bg-red-600 hover:bg-red-700 transition px-6 py-3 rounded-2xl font-semibold shadow-lg shadow-red-700/30">
+            WhatsApp
+          </button>
+        </div>
+      </header>
+
+      {/* HERO */}
+      <section className="relative min-h-screen flex items-center">
+        <div className="absolute inset-0">
+          <img
+            src="https://images.unsplash.com/photo-1517846693594-1567da72af75?q=80&w=2000&auto=format&fit=crop"
+            className="w-full h-full object-cover opacity-30"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-black/50"></div>
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(239,68,68,0.25),transparent_30%)]"></div>
+        </div>
+
+        <div className="relative max-w-7xl mx-auto px-6 pt-24 grid lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <div className="inline-flex items-center gap-3 bg-white/5 border border-white/10 px-5 py-2 rounded-full text-sm text-gray-300 backdrop-blur-md mb-8">
+              <div className="w-2 h-2 rounded-full bg-red-500"></div>
+              Taller especializado y accesorios premium
+            </div>
+
+            <h1 className="text-6xl md:text-8xl font-black leading-[0.9] tracking-tight">
+              DISEÑO.
+              <br />
+              POTENCIA.
+              <br />
+              <span className="text-red-500">VELOCIDAD.</span>
+            </h1>
+
+            <p className="text-gray-300 text-xl leading-relaxed mt-8 max-w-2xl">
+              Plataforma profesional para talleres y motociclistas.
+              Servicios especializados, accesorios premium y una experiencia digital moderna.
+            </p>
+
+            <div className="flex flex-wrap gap-5 mt-10">
+              <button className="bg-red-600 hover:bg-red-700 transition px-9 py-5 rounded-2xl font-bold text-lg shadow-2xl shadow-red-700/40">
+                Agendar servicio
+              </button>
+
+              <button className="border border-white/10 bg-white/5 backdrop-blur-md hover:bg-white/10 transition px-9 py-5 rounded-2xl font-bold text-lg">
+                Ver catálogo
+              </button>
+            </div>
+
+            <div className="grid grid-cols-3 gap-8 mt-16 max-w-xl">
+              <div>
+                <div className="text-4xl font-black">+500</div>
+                <div className="text-gray-400 mt-2 text-sm">Clientes satisfechos</div>
+              </div>
+
+              <div>
+                <div className="text-4xl font-black">24/7</div>
+                <div className="text-gray-400 mt-2 text-sm">Atención rápida</div>
+              </div>
+
+              <div>
+                <div className="text-4xl font-black">100%</div>
+                <div className="text-gray-400 mt-2 text-sm">Profesional</div>
+              </div>
+            </div>
+          </div>
+
+          <div className="relative hidden lg:block">
+            <div className="absolute -inset-10 bg-red-600/20 blur-3xl rounded-full"></div>
+
+            <div className="relative bg-white/5 border border-white/10 backdrop-blur-2xl rounded-[40px] overflow-hidden shadow-2xl shadow-black/60">
+              <img
+                src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1600&auto=format&fit=crop"
+                className="h-[700px] w-full object-cover"
+              />
+
+              <div className="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-black via-black/70 to-transparent">
+                <div className="flex justify-between items-center">
+                  <div>
+                    <div className="text-sm text-gray-400 uppercase tracking-[0.2em]">
+                      Moto Boutique
+                    </div>
+                    <div className="text-3xl font-black mt-2">
+                      Experiencia Premium
+                    </div>
+                  </div>
+
+                  <div className="bg-red-600 px-5 py-3 rounded-2xl font-bold">
+                    Racing
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SERVICES */}
+      <section className="max-w-7xl mx-auto px-6 py-28">
+        <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-16">
+          <div>
+            <div className="text-red-500 uppercase tracking-[0.3em] text-sm mb-4">
+              Servicios
+            </div>
+            <h2 className="text-5xl font-black leading-tight max-w-2xl">
+              Todo para motociclistas en una sola plataforma.
+            </h2>
+          </div>
+
+          <p className="text-gray-400 max-w-xl text-lg leading-relaxed">
+            Diseño moderno, experiencia rápida y automatización enfocada en mejorar la atención y las ventas del negocio.
+          </p>
+        </div>
+
+        <div className="grid lg:grid-cols-4 gap-7">
+          {[
+            'Escapes deportivos',
+            'Cascos premium',
+            'Servicio mecánico',
+            'Accesorios racing',
+          ].map((item, index) => (
+            <div
+              key={item}
+              className="group relative bg-white/5 border border-white/10 rounded-[32px] p-8 overflow-hidden hover:border-red-500/40 transition duration-500"
+            >
+              <div className="absolute inset-0 bg-gradient-to-b from-red-500/10 to-transparent opacity-0 group-hover:opacity-100 transition"></div>
+
+              <div className="relative">
+                <div className="w-16 h-16 rounded-3xl bg-red-600/20 border border-red-500/20 mb-8 flex items-center justify-center text-2xl font-black text-red-500">
+                  0{index + 1}
+                </div>
+
+                <h3 className="text-2xl font-bold leading-tight">
+                  {item}
+                </h3>
+
+                <p className="text-gray-400 mt-4 leading-relaxed">
+                  Atención especializada y productos premium con experiencia profesional.
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* GALLERY */}
+      <section className="bg-white/[0.03] border-y border-white/5 py-28">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="flex justify-between items-end mb-14">
+            <div>
+              <div className="text-red-500 uppercase tracking-[0.3em] text-sm mb-4">
+                Galería
+              </div>
+              <h2 className="text-5xl font-black">
+                Trabajos recientes
+              </h2>
+            </div>
+
+            <button className="border border-white/10 bg-white/5 hover:bg-white/10 transition px-6 py-4 rounded-2xl font-semibold">
+              Ver más proyectos
+            </button>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            {gallery.map((img) => (
+              <div
+                key={img}
+                className="group relative overflow-hidden rounded-[36px] border border-white/10 bg-black"
+              >
+                <img
+                  src={img}
+                  className="h-[420px] w-full object-cover group-hover:scale-105 transition duration-700"
+                />
+
+                <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+
+                <div className="absolute bottom-0 left-0 p-8">
+                  <div className="text-sm uppercase tracking-[0.25em] text-gray-300">
+                    Proyecto premium
+                  </div>
+                  <div className="text-3xl font-black mt-2">
+                    Moto personalizada
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="max-w-7xl mx-auto px-6 py-28">
+        <div className="relative overflow-hidden rounded-[48px] border border-white/10 bg-gradient-to-br from-red-700 via-red-600 to-red-500 p-14 md:p-20 shadow-[0_0_100px_rgba(239,68,68,0.25)]">
+          <div className="absolute top-0 right-0 w-96 h-96 bg-white/10 blur-3xl rounded-full"></div>
+
+          <div className="relative max-w-3xl">
+            <div className="text-white/70 uppercase tracking-[0.3em] text-sm mb-5">
+              Experiencia premium
+            </div>
+
+            <h2 className="text-5xl md:text-6xl font-black leading-tight">
+              Convierte tu taller en una marca seria y moderna.
+            </h2>
+
+            <p className="text-xl text-white/80 mt-8 leading-relaxed">
+              Automatiza procesos, organiza productos y ofrece una experiencia digital de alto nivel para tus clientes.
+            </p>
+
+            <div className="flex flex-wrap gap-5 mt-10">
+              <button className="bg-black hover:bg-neutral-900 transition px-10 py-5 rounded-2xl font-bold text-lg shadow-2xl">
+                Contactar ahora
+              </button>
+
+              <button className="border border-white/20 hover:bg-white/10 transition px-10 py-5 rounded-2xl font-bold text-lg">
+                Ver catálogo
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  )
+}
